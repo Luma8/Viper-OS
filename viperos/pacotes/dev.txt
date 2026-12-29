@@ -1,0 +1,10 @@
+base-devel
+git
+git-lfs
+docker
+docker-compose
+distrobox
+dotnet-sdk
+mise
+godot
+blender

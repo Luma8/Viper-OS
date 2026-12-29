@@ -1,0 +1,28 @@
+# Interface
+plasma-meta
+sddm
+sddm-kcm
+konsole
+less
+dolphin
+kate
+ark
+spectacle
+gwenview
+qt6-tools
+noto-fonts
+noto-fonts-emoji
+ttf-liberation
+# Sistema
+networkmanager
+pipewire
+pipewire-alsa
+pipewire-pulse
+wireplumber
+bluez
+bluez-utils
+power-profiles-daemon
+flatpak
+linux-headers
+linux-lts
+linux-lts-headers

@@ -1,0 +1,8 @@
+steam
+gamemode
+lib32-gamemode
+mangohud
+lib32-mangohud
+gamescope
+vulkan-icd-loader
+lib32-vulkan-icd-loader
